@@ -1,0 +1,12 @@
+runner/TestRunner.class
+framework/pages/ContactPage.class
+framework/manager/PageObjectManager.class
+framework/context/TestContext.class
+stepdefinitions/JupiterStepDefinitions.class
+framework/config/TestConfig.class
+framework/hooks/Hooks.class
+framework/factory/PlaywrightFactory.class
+framework/pages/HomePage.class
+framework/pages/CartPage.class
+framework/pages/ShopPage.class
+framework/pages/BasePage.class

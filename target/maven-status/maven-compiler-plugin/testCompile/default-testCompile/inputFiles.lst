@@ -1,0 +1,12 @@
+/Users/edmondcheung/src/assignment/src/test/java/framework/config/TestConfig.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/context/TestContext.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/factory/PlaywrightFactory.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/hooks/Hooks.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/manager/PageObjectManager.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/pages/BasePage.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/pages/CartPage.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/pages/ContactPage.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/pages/HomePage.java
+/Users/edmondcheung/src/assignment/src/test/java/framework/pages/ShopPage.java
+/Users/edmondcheung/src/assignment/src/test/java/runner/TestRunner.java
+/Users/edmondcheung/src/assignment/src/test/java/stepdefinitions/JupiterStepDefinitions.java
